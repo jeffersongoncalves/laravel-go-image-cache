@@ -2,6 +2,10 @@
 
 # Laravel Go Image Cache
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-image-cache?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-image-cache/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-image-cache/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-image-cache/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-image-cache?style=flat-square)](LICENSE.md)
+
 An SSRF-safe fetch-and-persist cache for remote images on a [Laravel for Go](https://go.laravel.com) disk:
 
 - fetches through [laravel-go-ssrf-guard](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard): public addresses only, checked on dial and on every redirect, size capped;
