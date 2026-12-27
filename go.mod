@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/jeffersongoncalves/laravel-go-ssrf-guard v0.1.0
-	go.laravel.com v0.2.0
+	go.laravel.com v0.3.0
 )
 
 require (
